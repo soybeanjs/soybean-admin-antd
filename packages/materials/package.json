@@ -16,11 +16,11 @@
   },
   "dependencies": {
     "@sa/utils": "workspace:*",
-    "@simonwep/pickr": "1.10.2",
+    "@simonwep/pickr": "1.10.3",
     "simplebar-vue": "2.4.2"
   },
   "devDependencies": {
     "typed-css-modules": "0.9.1",
-    "vue-tsc": "^3.3.12"
+    "vue-tsc": "^3.4.5"
   }
 }

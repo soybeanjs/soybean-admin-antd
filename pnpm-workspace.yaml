@@ -23,6 +23,11 @@ linkWorkspacePackages: true
 minimumReleaseAgeExclude:
   - '@iconify/json@2.2.541'
   - '@types/node@26.6.5'
+  - '@intlify/core-base@11.7.2'
+  - '@intlify/devtools-types@11.7.2'
+  - '@intlify/message-compiler@11.7.2'
+  - '@intlify/shared@11.7.2'
+  - vue-i18n@11.7.2
 peerDependencyRules:
   allowAny:
     - vite
