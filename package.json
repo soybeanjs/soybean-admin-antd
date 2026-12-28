@@ -78,6 +78,7 @@
     "consola": "3.4.2",
     "eslint": "^10.12.0",
     "kolorist": "1.8.0",
+    "msw": "^3.0.13",
     "sass": "1.105.1",
     "tsx": "^4.23.15",
     "typescript": "catalog:",
@@ -96,5 +97,10 @@
     "pnpm": ">=10.5.0"
   },
   "packageManager": "pnpm@12.10.1",
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  },
   "website": "https://antd.soybeanjs.cn"
 }
