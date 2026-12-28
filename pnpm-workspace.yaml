@@ -1,12 +1,22 @@
 packages:
   - 'packages/*'
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@1.1.0
-  vite-plus: 1.1.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
   typescript: npm:typescript-native-bridge@latest
 overrides:
   typescript: 'catalog:'
   vite@*: 'catalog:'
+  cross-spawn: 7.1.2
+  css-what: 8.1.0
+  domutils: 4.1.2
+  glob: 15.0.17
+  micromatch: 4.0.8
+  minimatch: 11.0.28
+  postcss-selector-parser: 7.2.1
+  'semver@^6.0.0': 6.3.2
+  'semver@^7.0.0': 7.8.6
+  ws: 8.23.4
 allowBuilds:
   '@antv/util': false
   '@parcel/watcher': false
@@ -28,6 +38,7 @@ minimumReleaseAgeExclude:
   - '@intlify/message-compiler@11.7.2'
   - '@intlify/shared@11.7.2'
   - vue-i18n@11.7.2
+  - glob@15.0.17
 peerDependencyRules:
   allowAny:
     - vite

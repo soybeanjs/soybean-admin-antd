@@ -86,7 +86,7 @@
     "unplugin-icons": "24.0.1",
     "unplugin-vue-components": "32.1.0",
     "vite-plugin-progress": "0.1.0",
-    "vite-plugin-svg-icons": "2.0.1",
+    "vite-plugin-svg-icons-ng": "1.10.0",
     "vite-plugin-vue-devtools": "8.2.1",
     "vite-plugin-vue-transition-root-validator": "^0.1.0",
     "vite-plus": "catalog:",
